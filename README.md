@@ -3,12 +3,23 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=180&color=0:0d1117,100:1f6feb&text=Kamneev%20Singh&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=CS%20undergrad%20%C2%B7%20VIT%20Vellore%20%C2%B7%20New%20Delhi&descAlignY=60&descSize=18" alt="Kamneev Singh banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+Kamneev.;CS+undergrad+at+VIT+Vellore.;Software+intern+at+QuantYog.;I+like+finding+out+where+things+break." alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+Kamneev.;CS+undergrad+at+VIT+Vellore.;I+like+finding+out+where+things+break." alt="Typing animation" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kamneev-singh-a740113a5)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamneevsingh214@gmail.com)
 
 </div>
+
+```text
+$ whoami
+kamneev
+
+$ ls ~/work
+lexverify/  krypton-sdn/  code-search/  esp32-black-box/
+
+$ echo $LOCATION
+New Delhi, India
+```
 
 ## About me
 
